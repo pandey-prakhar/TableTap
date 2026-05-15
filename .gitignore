@@ -8,12 +8,10 @@ node_modules/
 out/
 build/
 
-# env files
+# env files — never commit secrets
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo
@@ -22,3 +20,5 @@ next-env.d.ts
 # misc
 .DS_Store
 *.pem
+*.key
+.vercel
