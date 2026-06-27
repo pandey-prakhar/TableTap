@@ -1,4 +1,4 @@
-# TableTap
+# TableTap - Vibe coded :)
 
 A multi-tenant QR-based restaurant ordering system. Customers scan a QR code at their table, browse the menu, place orders, and track status in real time. The kitchen sees live order cards; the owner sees live stats and attendant requests.
 
